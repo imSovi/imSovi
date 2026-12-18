@@ -4,6 +4,8 @@
 
 <div align="center">  
 
-<div align="center">  sign it
+<p align="center"> 
+ 
+ ${\textsf{\color{#4B3B47} sign it  }}$
  
  [𖠰](https://colormytree.me/2026/01KBBAR9N1APRXHZ487XW9WFQ1)

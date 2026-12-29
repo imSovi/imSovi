@@ -6,6 +6,9 @@
 
 <p align="center"> 
  
- ${\textsf{\color{#442F38} sign it  }}$
+ ${\textsf{\color{#581d7e} sign it  }}$
  
- [𖠰](https://colormytree.me/2026/01KBBAR9N1APRXHZ487XW9WFQ1)
+ [𑄝੭](https://horrorhusbands.atabook.org/)
+
+
+<img width="1290" height="309" alt="image1 (4)" src="https://github.com/user-attachments/assets/badaec93-b7db-4a8c-8113-62e4a56a23df" />

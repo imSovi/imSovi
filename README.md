@@ -6,7 +6,7 @@
 
 <p align="center"> 
  
- ${\textsf{\color{#581d7e} sign it  }}$
+
  
  [𑄝੭](https://horrorhusbands.atabook.org/)
 
